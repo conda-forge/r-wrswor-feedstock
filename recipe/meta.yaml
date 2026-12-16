@@ -3,7 +3,7 @@
 
 package:
   name: r-wrswor
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 9a926a650a1257dae23566953789f650e7ea0234cb24d67a4713637635ddecf9
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
